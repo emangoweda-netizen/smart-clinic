@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/smart-clinic/static/css/main.7f62b1f1.css",
+    "main.js": "/smart-clinic/static/js/main.6a3b5000.js",
+    "static/js/453.f4950650.chunk.js": "/smart-clinic/static/js/453.f4950650.chunk.js",
+    "index.html": "/smart-clinic/index.html",
+    "main.7f62b1f1.css.map": "/smart-clinic/static/css/main.7f62b1f1.css.map",
+    "main.6a3b5000.js.map": "/smart-clinic/static/js/main.6a3b5000.js.map",
+    "453.f4950650.chunk.js.map": "/smart-clinic/static/js/453.f4950650.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7f62b1f1.css",
+    "static/js/main.6a3b5000.js"
+  ]
+}
